@@ -1,0 +1,71 @@
+{
+  "modelo": "CNN",
+  "dataset": "EuroSAT RGB (27,000 imágenes Sentinel-2, 10 clases)",
+  "cnn_propia": {
+    "parametros": 1175786,
+    "mejor_epoca": 28,
+    "tiempo_s": 321,
+    "test_accuracy": 0.978519,
+    "test_f1_macro": 0.978298,
+    "loss_final": {
+      "funcion": "Cross-entropy",
+      "train": 0.05388,
+      "validation": 0.069409,
+      "test": 0.062762
+    }
+  },
+  "baseline_mlp_pixeles": {
+    "parametros": 6358922,
+    "mejor_epoca": 18,
+    "tiempo_s": 15,
+    "test_accuracy": 0.641975,
+    "test_f1_macro": 0.63777,
+    "loss_final": {
+      "funcion": "Cross-entropy",
+      "train": 0.812731,
+      "validation": 1.021733,
+      "test": 1.008134
+    }
+  },
+  "resnet18_finetune": {
+    "parametros": 11181642,
+    "mejor_epoca": 7,
+    "epocas": 8,
+    "tiempo_s": 198,
+    "test_accuracy": 0.985432,
+    "test_f1_macro": 0.984912,
+    "loss_final": {
+      "funcion": "Cross-entropy",
+      "train": 0.026867,
+      "validation": 0.043092,
+      "test": 0.036489
+    }
+  },
+  "confusiones_principales": [
+    {
+      "errores": 9,
+      "real": "Río",
+      "predicha": "Cultivo anual"
+    },
+    {
+      "errores": 9,
+      "real": "Cultivo anual",
+      "predicha": "Cultivo permanente"
+    },
+    {
+      "errores": 8,
+      "real": "Cultivo permanente",
+      "predicha": "Cultivo anual"
+    },
+    {
+      "errores": 7,
+      "real": "Pastizal",
+      "predicha": "Cultivo anual"
+    },
+    {
+      "errores": 7,
+      "real": "Cultivo permanente",
+      "predicha": "Vegetación herbácea"
+    }
+  ]
+}

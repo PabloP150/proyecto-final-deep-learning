@@ -1,0 +1,57 @@
+{
+  "modelo": "MLP",
+  "dataset": "UCI Predict Students' Dropout and Academic Success (4,424 estudiantes)",
+  "mejor_config": {
+    "name": "lr0.001_wd0.01_256x128_sinpesos",
+    "hidden": [
+      256,
+      128
+    ],
+    "dropout": 0.5,
+    "lr": 0.001,
+    "weight_decay": 0.01,
+    "class_weights": false,
+    "batch_size": 64,
+    "max_epochs": 400,
+    "patience": 30
+  },
+  "parametros": 65027,
+  "mejor_epoca": 16,
+  "test": {
+    "accuracy": 0.798193,
+    "f1_macro": 0.725893,
+    "recall_abandono": 0.82243,
+    "precision_abandono": 0.792793,
+    "f1_sigue_inscrito": 0.487562
+  },
+  "test_loss": 0.506694,
+  "loss_final": {
+    "funcion": "Cross-entropy",
+    "train": 0.475427,
+    "validation": 0.582355,
+    "test": 0.506694
+  },
+  "baselines_test": {
+    "Clase mayoritaria": {
+      "accuracy": 0.498494,
+      "f1_macro": 0.221776,
+      "recall_abandono": 0.0,
+      "precision_abandono": 0.0,
+      "f1_sigue_inscrito": 0.0
+    },
+    "Regresión logística": {
+      "accuracy": 0.768072,
+      "f1_macro": 0.732851,
+      "recall_abandono": 0.752336,
+      "precision_abandono": 0.851852,
+      "f1_sigue_inscrito": 0.553633
+    },
+    "Random Forest": {
+      "accuracy": 0.799699,
+      "f1_macro": 0.759793,
+      "recall_abandono": 0.803738,
+      "precision_abandono": 0.877551,
+      "f1_sigue_inscrito": 0.573585
+    }
+  }
+}

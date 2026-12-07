@@ -1,0 +1,13 @@
+# Entorno
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+
+# Datos: se descargan automáticamente al ejecutar 01, 02 y 03 (el 04 reutiliza los del 03)
+data/
+
+# Checkpoints grandes que se regeneran al ejecutar 02_CNN.ipynb:
+# ResNet18 preentrenada y afinada (45 MB) y el baseline MLP sobre los píxeles (25 MB)
+models/*resnet*
+models/cnn_baseline_mlp.pt
